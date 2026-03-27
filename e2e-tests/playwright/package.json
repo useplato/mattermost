@@ -27,7 +27,7 @@
     "@mattermost/client": "file:../../webapp/platform/client",
     "@mattermost/playwright-lib": "*",
     "@mattermost/types": "file:../../webapp/platform/types",
-    "@playwright/test": "1.53.2",
+    "@playwright/test": "1.58.2",
     "cross-env": "7.0.3",
     "dayjs": "1.11.13",
     "luxon": "3.6.1",
@@ -40,7 +40,7 @@
     "eslint-import-resolver-typescript": "4.4.4",
     "eslint-plugin-header": "3.1.1",
     "eslint-plugin-import": "2.32.0",
-    "glob": "11.0.3",
+    "glob": "12.0.0",
     "prettier": "3.6.2",
     "typescript": "5.8.3"
   }

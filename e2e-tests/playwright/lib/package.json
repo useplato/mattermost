@@ -59,7 +59,7 @@
     "@types/mime-types": "3.0.1",
     "@types/node": "24.0.10",
     "@types/react": "19.1.8",
-    "rollup": "4.44.2",
+    "rollup": "4.59.0",
     "rollup-plugin-copy": "3.5.0"
   },
   "peerDependencies": {
