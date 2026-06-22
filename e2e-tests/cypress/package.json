@@ -75,7 +75,7 @@
     "shelljs": "0.8.5",
     "timezones.json": "1.7.1",
     "typescript": "5.4.5",
-    "uuid": "9.0.1",
+    "uuid": "14.0.0",
     "yargs": "17.7.2"
   },
   "overrides": {
